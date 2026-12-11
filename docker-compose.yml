@@ -1,0 +1,17 @@
+# The loan servicing database (OLTP), with logical replication enabled for log-based CDC.
+name: metro2
+services:
+  servicing-db:
+    image: postgres:17-alpine
+    command: ["postgres", "-c", "wal_level=logical", "-c", "max_replication_slots=4", "-c", "max_wal_senders=4"]
+    ports: ["5448:5432"]
+    environment:
+      POSTGRES_USER: servicing
+      POSTGRES_PASSWORD: servicing
+      POSTGRES_DB: servicing
+    volumes:
+      - ./sql/servicing.sql:/docker-entrypoint-initdb.d/01-servicing.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U servicing"]
+      interval: 3s
+      retries: 20
