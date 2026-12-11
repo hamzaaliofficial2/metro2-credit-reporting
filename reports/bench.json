@@ -1,0 +1,889 @@
+{
+  "simulation": {
+    "loans": 15200,
+    "events": {
+      "dispute": 712,
+      "forbearance": 898,
+      "address_change": 737,
+      "bankruptcy": 123,
+      "payment": 206091,
+      "payoff": 2678,
+      "forbearance_skip": 1953,
+      "payment_deleted": 828,
+      "bulk_recoveries": 1195,
+      "bulk_address_standardised": 998,
+      "charge_off": 1356
+    },
+    "defects": {
+      "chargeoff_no_dofd": 37,
+      "payoff_residual_balance": 70,
+      "forbearance_aged": 135,
+      "dofd_reaged": 857,
+      "closed_no_date": 77,
+      "cured_left_past_due": 150
+    },
+    "months": 24,
+    "seconds": 163.5
+  },
+  "change_capture": {
+    "log_cdc": {
+      "messages": 496444,
+      "transactions": 732,
+      "changes": 479780,
+      "bytes": 94035441,
+      "decode_seconds": 6.77,
+      "replayed_transactions_skipped": 15,
+      "reconnects": 1,
+      "replayed_changes_skipped": 14354,
+      "events_by_op": {
+        "U": 240920,
+        "I": 238032,
+        "D": 828
+      },
+      "drain_seconds": 7.8,
+      "max_slot_lag_bytes": 9075728
+    },
+    "polling": {
+      "polls": 24,
+      "rows": 459520,
+      "seconds": 2.69
+    },
+    "snapshot_seconds": 6.2,
+    "history_rows": {
+      "log_cdc": {
+        "log_cdc_borrowers_scd2": 17058,
+        "log_cdc_loans_scd2": 253560,
+        "log_cdc_payments_scd2": 207748,
+        "log_cdc_disputes_scd2": 1414
+      },
+      "polling": {
+        "polling_borrowers_scd2": 16006,
+        "polling_loans_scd2": 236211,
+        "polling_payments_scd2": 206356,
+        "polling_disputes_scd2": 947
+      }
+    }
+  },
+  "file_vs_snapshot": {
+    "log_cdc": {
+      "records_compared": 264867,
+      "records_differing": 0,
+      "months_with_differences": 0,
+      "missing_records": 0,
+      "extra_records": 0,
+      "fields_differing": {}
+    },
+    "polling": {
+      "records_compared": 264867,
+      "records_differing": 13638,
+      "months_with_differences": 22,
+      "missing_records": 0,
+      "extra_records": 0,
+      "fields_differing": {
+        "address": 8986,
+        "current_balance": 5014
+      }
+    }
+  },
+  "file_vs_snapshot_by_month": {
+    "log_cdc": [
+      {
+        "month": "2023-01",
+        "records_a": 8300,
+        "records_b": 8300,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-02",
+        "records_a": 8210,
+        "records_b": 8210,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-03",
+        "records_a": 8792,
+        "records_b": 8792,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-04",
+        "records_a": 8717,
+        "records_b": 8717,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-05",
+        "records_a": 9302,
+        "records_b": 9302,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-06",
+        "records_a": 9233,
+        "records_b": 9233,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-07",
+        "records_a": 9799,
+        "records_b": 9799,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-08",
+        "records_a": 9741,
+        "records_b": 9741,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-09",
+        "records_a": 10326,
+        "records_b": 10326,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-10",
+        "records_a": 10268,
+        "records_b": 10268,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-11",
+        "records_a": 10824,
+        "records_b": 10824,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-12",
+        "records_a": 10797,
+        "records_b": 10797,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-01",
+        "records_a": 11350,
+        "records_b": 11350,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-02",
+        "records_a": 11295,
+        "records_b": 11295,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-03",
+        "records_a": 11838,
+        "records_b": 11838,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-04",
+        "records_a": 11793,
+        "records_b": 11793,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-05",
+        "records_a": 12316,
+        "records_b": 12316,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-06",
+        "records_a": 12287,
+        "records_b": 12287,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-07",
+        "records_a": 12797,
+        "records_b": 12797,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-08",
+        "records_a": 12787,
+        "records_b": 12787,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-09",
+        "records_a": 13294,
+        "records_b": 13294,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-10",
+        "records_a": 13269,
+        "records_b": 13269,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-11",
+        "records_a": 13779,
+        "records_b": 13779,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2024-12",
+        "records_a": 13753,
+        "records_b": 13753,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      }
+    ],
+    "polling": [
+      {
+        "month": "2023-01",
+        "records_a": 8300,
+        "records_b": 8300,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-02",
+        "records_a": 8210,
+        "records_b": 8210,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 0,
+        "fields_differing": {}
+      },
+      {
+        "month": "2023-03",
+        "records_a": 8792,
+        "records_b": 8792,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 80,
+        "fields_differing": {
+          "address": 80
+        }
+      },
+      {
+        "month": "2023-04",
+        "records_a": 8717,
+        "records_b": 8717,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 76,
+        "fields_differing": {
+          "address": 76
+        }
+      },
+      {
+        "month": "2023-05",
+        "records_a": 9302,
+        "records_b": 9302,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 79,
+        "fields_differing": {
+          "address": 79
+        }
+      },
+      {
+        "month": "2023-06",
+        "records_a": 9233,
+        "records_b": 9233,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 184,
+        "fields_differing": {
+          "address": 184
+        }
+      },
+      {
+        "month": "2023-07",
+        "records_a": 9799,
+        "records_b": 9799,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 188,
+        "fields_differing": {
+          "address": 188
+        }
+      },
+      {
+        "month": "2023-08",
+        "records_a": 9741,
+        "records_b": 9741,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 181,
+        "fields_differing": {
+          "address": 181
+        }
+      },
+      {
+        "month": "2023-09",
+        "records_a": 10326,
+        "records_b": 10326,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 342,
+        "fields_differing": {
+          "current_balance": 40,
+          "address": 302
+        }
+      },
+      {
+        "month": "2023-10",
+        "records_a": 10268,
+        "records_b": 10268,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 325,
+        "fields_differing": {
+          "current_balance": 40,
+          "address": 285
+        }
+      },
+      {
+        "month": "2023-11",
+        "records_a": 10824,
+        "records_b": 10824,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 334,
+        "fields_differing": {
+          "current_balance": 40,
+          "address": 294
+        }
+      },
+      {
+        "month": "2023-12",
+        "records_a": 10797,
+        "records_b": 10797,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 517,
+        "fields_differing": {
+          "current_balance": 133,
+          "address": 391
+        }
+      },
+      {
+        "month": "2024-01",
+        "records_a": 11350,
+        "records_b": 11350,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 527,
+        "fields_differing": {
+          "current_balance": 133,
+          "address": 401
+        }
+      },
+      {
+        "month": "2024-02",
+        "records_a": 11295,
+        "records_b": 11295,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 514,
+        "fields_differing": {
+          "current_balance": 133,
+          "address": 388
+        }
+      },
+      {
+        "month": "2024-03",
+        "records_a": 11838,
+        "records_b": 11838,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 752,
+        "fields_differing": {
+          "current_balance": 269,
+          "address": 497
+        }
+      },
+      {
+        "month": "2024-04",
+        "records_a": 11793,
+        "records_b": 11793,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 736,
+        "fields_differing": {
+          "current_balance": 269,
+          "address": 481
+        }
+      },
+      {
+        "month": "2024-05",
+        "records_a": 12316,
+        "records_b": 12316,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 746,
+        "fields_differing": {
+          "current_balance": 269,
+          "address": 491
+        }
+      },
+      {
+        "month": "2024-06",
+        "records_a": 12287,
+        "records_b": 12287,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 962,
+        "fields_differing": {
+          "current_balance": 411,
+          "address": 581
+        }
+      },
+      {
+        "month": "2024-07",
+        "records_a": 12797,
+        "records_b": 12797,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 968,
+        "fields_differing": {
+          "current_balance": 411,
+          "address": 587
+        }
+      },
+      {
+        "month": "2024-08",
+        "records_a": 12787,
+        "records_b": 12787,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 952,
+        "fields_differing": {
+          "current_balance": 411,
+          "address": 571
+        }
+      },
+      {
+        "month": "2024-09",
+        "records_a": 13294,
+        "records_b": 13294,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 1239,
+        "fields_differing": {
+          "current_balance": 569,
+          "address": 718
+        }
+      },
+      {
+        "month": "2024-10",
+        "records_a": 13269,
+        "records_b": 13269,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 1216,
+        "fields_differing": {
+          "current_balance": 569,
+          "address": 695
+        }
+      },
+      {
+        "month": "2024-11",
+        "records_a": 13779,
+        "records_b": 13779,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 1231,
+        "fields_differing": {
+          "current_balance": 569,
+          "address": 710
+        }
+      },
+      {
+        "month": "2024-12",
+        "records_a": 13753,
+        "records_b": 13753,
+        "missing_in_b": 0,
+        "extra_in_b": 0,
+        "records_differing": 1489,
+        "fields_differing": {
+          "current_balance": 748,
+          "address": 806
+        }
+      }
+    ]
+  },
+  "rules": {
+    "chargeoff_no_dofd": {
+      "injected": 37,
+      "flagged": 37,
+      "true_positive": 37,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "paid_with_balance": {
+      "injected": 70,
+      "flagged": 70,
+      "true_positive": 70,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "closed_no_date": {
+      "injected": 77,
+      "flagged": 77,
+      "true_positive": 77,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "current_with_past_due": {
+      "injected": 148,
+      "flagged": 148,
+      "true_positive": 148,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "dofd_reaged": {
+      "injected": 857,
+      "flagged": 854,
+      "true_positive": 854,
+      "precision": 1.0,
+      "recall": 0.996
+    },
+    "forbearance_aged": {
+      "injected": 134,
+      "flagged": 134,
+      "true_positive": 134,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "dispute_overdue": {
+      "injected": 224,
+      "flagged": 224,
+      "true_positive": 224,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "findings_by_rule": {
+    "chargeoff_no_dofd": 368,
+    "closed_no_date": 540,
+    "current_with_past_due": 1086,
+    "dispute_overdue": 225,
+    "dofd_reaged": 854,
+    "forbearance_aged": 340,
+    "paid_with_balance": 451
+  },
+  "gate": {
+    "records_submitted": 263194,
+    "records_held": 1673,
+    "by_month": [
+      {
+        "month": "2023-01",
+        "records": 8300,
+        "held": 9,
+        "by_rule": {
+          "paid_with_balance": 9
+        }
+      },
+      {
+        "month": "2023-02",
+        "records": 8210,
+        "held": 13,
+        "by_rule": {
+          "dofd_reaged": 12,
+          "paid_with_balance": 1
+        }
+      },
+      {
+        "month": "2023-03",
+        "records": 8792,
+        "held": 41,
+        "by_rule": {
+          "dofd_reaged": 30,
+          "paid_with_balance": 11
+        }
+      },
+      {
+        "month": "2023-04",
+        "records": 8717,
+        "held": 28,
+        "by_rule": {
+          "dofd_reaged": 24,
+          "paid_with_balance": 4
+        }
+      },
+      {
+        "month": "2023-05",
+        "records": 9302,
+        "held": 49,
+        "by_rule": {
+          "dofd_reaged": 36,
+          "paid_with_balance": 13
+        }
+      },
+      {
+        "month": "2023-06",
+        "records": 9233,
+        "held": 38,
+        "by_rule": {
+          "chargeoff_no_dofd": 2,
+          "dofd_reaged": 29,
+          "paid_with_balance": 7
+        }
+      },
+      {
+        "month": "2023-07",
+        "records": 9799,
+        "held": 55,
+        "by_rule": {
+          "chargeoff_no_dofd": 3,
+          "dofd_reaged": 38,
+          "paid_with_balance": 14
+        }
+      },
+      {
+        "month": "2023-08",
+        "records": 9741,
+        "held": 46,
+        "by_rule": {
+          "chargeoff_no_dofd": 4,
+          "dofd_reaged": 33,
+          "paid_with_balance": 9
+        }
+      },
+      {
+        "month": "2023-09",
+        "records": 10326,
+        "held": 60,
+        "by_rule": {
+          "chargeoff_no_dofd": 7,
+          "dofd_reaged": 37,
+          "paid_with_balance": 16
+        }
+      },
+      {
+        "month": "2023-10",
+        "records": 10268,
+        "held": 51,
+        "by_rule": {
+          "chargeoff_no_dofd": 9,
+          "dofd_reaged": 33,
+          "paid_with_balance": 9
+        }
+      },
+      {
+        "month": "2023-11",
+        "records": 10824,
+        "held": 62,
+        "by_rule": {
+          "chargeoff_no_dofd": 10,
+          "dofd_reaged": 34,
+          "paid_with_balance": 18
+        }
+      },
+      {
+        "month": "2023-12",
+        "records": 10797,
+        "held": 63,
+        "by_rule": {
+          "chargeoff_no_dofd": 15,
+          "dofd_reaged": 37,
+          "paid_with_balance": 11
+        }
+      },
+      {
+        "month": "2024-01",
+        "records": 11350,
+        "held": 77,
+        "by_rule": {
+          "chargeoff_no_dofd": 16,
+          "dofd_reaged": 41,
+          "paid_with_balance": 20
+        }
+      },
+      {
+        "month": "2024-02",
+        "records": 11295,
+        "held": 70,
+        "by_rule": {
+          "chargeoff_no_dofd": 17,
+          "dofd_reaged": 39,
+          "paid_with_balance": 14
+        }
+      },
+      {
+        "month": "2024-03",
+        "records": 11838,
+        "held": 87,
+        "by_rule": {
+          "chargeoff_no_dofd": 20,
+          "dofd_reaged": 42,
+          "paid_with_balance": 25
+        }
+      },
+      {
+        "month": "2024-04",
+        "records": 11793,
+        "held": 90,
+        "by_rule": {
+          "chargeoff_no_dofd": 23,
+          "dofd_reaged": 45,
+          "paid_with_balance": 22
+        }
+      },
+      {
+        "month": "2024-05",
+        "records": 12316,
+        "held": 99,
+        "by_rule": {
+          "chargeoff_no_dofd": 24,
+          "dofd_reaged": 45,
+          "paid_with_balance": 30
+        }
+      },
+      {
+        "month": "2024-06",
+        "records": 12287,
+        "held": 88,
+        "by_rule": {
+          "chargeoff_no_dofd": 26,
+          "dofd_reaged": 36,
+          "paid_with_balance": 26
+        }
+      },
+      {
+        "month": "2024-07",
+        "records": 12797,
+        "held": 100,
+        "by_rule": {
+          "chargeoff_no_dofd": 27,
+          "dofd_reaged": 41,
+          "paid_with_balance": 32
+        }
+      },
+      {
+        "month": "2024-08",
+        "records": 12787,
+        "held": 103,
+        "by_rule": {
+          "chargeoff_no_dofd": 28,
+          "dofd_reaged": 47,
+          "paid_with_balance": 28
+        }
+      },
+      {
+        "month": "2024-09",
+        "records": 13294,
+        "held": 102,
+        "by_rule": {
+          "chargeoff_no_dofd": 33,
+          "dofd_reaged": 35,
+          "paid_with_balance": 34
+        }
+      },
+      {
+        "month": "2024-10",
+        "records": 13269,
+        "held": 117,
+        "by_rule": {
+          "chargeoff_no_dofd": 33,
+          "dofd_reaged": 56,
+          "paid_with_balance": 28
+        }
+      },
+      {
+        "month": "2024-11",
+        "records": 13779,
+        "held": 111,
+        "by_rule": {
+          "chargeoff_no_dofd": 34,
+          "dofd_reaged": 39,
+          "paid_with_balance": 38
+        }
+      },
+      {
+        "month": "2024-12",
+        "records": 13753,
+        "held": 114,
+        "by_rule": {
+          "chargeoff_no_dofd": 37,
+          "dofd_reaged": 45,
+          "paid_with_balance": 32
+        }
+      }
+    ]
+  },
+  "fixed_width_round_trip_identical": true,
+  "rebuild_seconds": 117.3,
+  "bench_seconds": 281.0
+}
