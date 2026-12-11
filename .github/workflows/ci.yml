@@ -1,0 +1,33 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      servicing-db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: servicing
+          POSTGRES_PASSWORD: servicing
+          POSTGRES_DB: servicing
+        ports: ["5448:5432"]
+        options: >-
+          --health-cmd "pg_isready -U servicing" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      # service containers cannot take server flags: turn on logical decoding and restart
+      - name: enable logical replication
+        run: |
+          cid=$(docker ps -q --filter "ancestor=postgres:17-alpine")
+          docker exec "$cid" sh -c "echo 'wal_level = logical' >> /var/lib/postgresql/data/postgresql.conf"
+          docker restart "$cid"
+          until docker exec "$cid" pg_isready -U servicing; do sleep 1; done
+      - run: uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e ".[dev]"
+      - run: .venv/bin/ruff check src tests
+      - run: .venv/bin/python -m pytest -m "not integration"
+      - run: .venv/bin/python -m pytest -m integration
